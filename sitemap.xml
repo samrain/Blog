@@ -2,25 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.samrainhan.com/tags/agent/</loc>
-    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
-  </url><url>
     <loc>https://www.samrainhan.com/tags/ai/</loc>
-    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
+    <lastmod>2026-12-21T15:45:38+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/categories/</loc>
-    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
+    <lastmod>2026-12-21T15:45:38+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/posts/</loc>
-    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
+    <lastmod>2026-12-21T15:45:38+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/</loc>
-    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
+    <lastmod>2026-12-21T15:45:38+08:00</lastmod>
+  </url><url>
+    <loc>https://www.samrainhan.com/tags/stc/</loc>
+    <lastmod>2026-12-21T15:45:38+08:00</lastmod>
+  </url><url>
+    <loc>https://www.samrainhan.com/posts/2026-12-21-simplified-technical-chinese/</loc>
+    <lastmod>2026-12-21T15:45:38+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/tags/</loc>
-    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
+    <lastmod>2026-12-21T15:45:38+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/categories/work/</loc>
+    <lastmod>2026-12-21T15:45:38+08:00</lastmod>
+  </url><url>
+    <loc>https://www.samrainhan.com/tags/%E4%B8%AD%E6%96%87/</loc>
+    <lastmod>2026-12-21T15:45:38+08:00</lastmod>
+  </url><url>
+    <loc>https://www.samrainhan.com/tags/%E8%A7%84%E8%8C%83/</loc>
+    <lastmod>2026-12-21T15:45:38+08:00</lastmod>
+  </url><url>
+    <loc>https://www.samrainhan.com/tags/agent/</loc>
     <lastmod>2026-12-20T21:41:59+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/tags/%E5%8A%9E%E5%85%AC%E5%B9%B3%E5%8F%B0/</loc>
@@ -1392,9 +1404,6 @@
     <lastmod>2022-09-23T22:57:52+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/posts/2022-09-23-conference-management-specifications/</loc>
-    <lastmod>2022-09-23T22:57:52+08:00</lastmod>
-  </url><url>
-    <loc>https://www.samrainhan.com/tags/%E8%A7%84%E8%8C%83/</loc>
     <lastmod>2022-09-23T22:57:52+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/tags/%E6%8A%80%E6%9C%AF%E6%9C%8D%E5%8A%A1/</loc>
@@ -4144,9 +4153,6 @@
   </url><url>
     <loc>https://www.samrainhan.com/tags/%E7%9F%AD%E8%AF%AD/</loc>
     <lastmod>2015-07-16T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.samrainhan.com/tags/%E4%B8%AD%E6%96%87/</loc>
-    <lastmod>2015-07-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/tags/%E4%B8%AD%E6%96%87%E5%8C%85/</loc>
     <lastmod>2015-07-14T00:00:00+00:00</lastmod>

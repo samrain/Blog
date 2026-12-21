@@ -10,21 +10,42 @@
 		
 		
 		
-			<lastBuildDate>Sun, 20 Dec 2026 21:41:59 +0800</lastBuildDate>
+			<lastBuildDate>Mon, 21 Dec 2026 15:45:38 +0800</lastBuildDate>
 		
 			<atom:link href="https://www.samrainhan.com/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AI</title>
+				<link>https://www.samrainhan.com/tags/ai/</link>
+				<pubDate>Mon, 21 Dec 2026 15:45:38 +0800</pubDate>
+				<guid>https://www.samrainhan.com/tags/ai/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>STC</title>
+				<link>https://www.samrainhan.com/tags/stc/</link>
+				<pubDate>Mon, 21 Dec 2026 15:45:38 +0800</pubDate>
+				<guid>https://www.samrainhan.com/tags/stc/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>中文</title>
+				<link>https://www.samrainhan.com/tags/%E4%B8%AD%E6%96%87/</link>
+				<pubDate>Mon, 21 Dec 2026 15:45:38 +0800</pubDate>
+				<guid>https://www.samrainhan.com/tags/%E4%B8%AD%E6%96%87/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>规范</title>
+				<link>https://www.samrainhan.com/tags/%E8%A7%84%E8%8C%83/</link>
+				<pubDate>Mon, 21 Dec 2026 15:45:38 +0800</pubDate>
+				<guid>https://www.samrainhan.com/tags/%E8%A7%84%E8%8C%83/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Agent</title>
 				<link>https://www.samrainhan.com/tags/agent/</link>
 				<pubDate>Sun, 20 Dec 2026 21:41:59 +0800</pubDate>
 				<guid>https://www.samrainhan.com/tags/agent/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>AI</title>
-				<link>https://www.samrainhan.com/tags/ai/</link>
-				<pubDate>Sun, 20 Dec 2026 21:41:59 +0800</pubDate>
-				<guid>https://www.samrainhan.com/tags/ai/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -2114,13 +2135,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>规范</title>
-				<link>https://www.samrainhan.com/tags/%E8%A7%84%E8%8C%83/</link>
-				<pubDate>Fri, 23 Sep 2022 22:57:52 +0800</pubDate>
-				<guid>https://www.samrainhan.com/tags/%E8%A7%84%E8%8C%83/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>技术服务</title>
 				<link>https://www.samrainhan.com/tags/%E6%8A%80%E6%9C%AF%E6%9C%8D%E5%8A%A1/</link>
 				<pubDate>Wed, 21 Sep 2022 20:07:09 +0800</pubDate>
@@ -4130,7 +4144,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>SqlServer</title>
+				<title>Sqlserver</title>
 				<link>https://www.samrainhan.com/tags/sqlserver/</link>
 				<pubDate>Sat, 30 Jun 2018 14:30:17 +0800</pubDate>
 				<guid>https://www.samrainhan.com/tags/sqlserver/</guid>
@@ -4557,7 +4571,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>APP</title>
+				<title>App</title>
 				<link>https://www.samrainhan.com/tags/app/</link>
 				<pubDate>Thu, 07 Jul 2016 00:00:00 +0000</pubDate>
 				<guid>https://www.samrainhan.com/tags/app/</guid>
@@ -4963,7 +4977,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Net</title>
+				<title>NET</title>
 				<link>https://www.samrainhan.com/tags/net/</link>
 				<pubDate>Tue, 24 May 2016 00:00:00 +0000</pubDate>
 				<guid>https://www.samrainhan.com/tags/net/</guid>
@@ -5411,13 +5425,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>中文</title>
-				<link>https://www.samrainhan.com/tags/%E4%B8%AD%E6%96%87/</link>
-				<pubDate>Tue, 14 Jul 2015 00:00:00 +0000</pubDate>
-				<guid>https://www.samrainhan.com/tags/%E4%B8%AD%E6%96%87/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>中文包</title>
 				<link>https://www.samrainhan.com/tags/%E4%B8%AD%E6%96%87%E5%8C%85/</link>
 				<pubDate>Tue, 14 Jul 2015 00:00:00 +0000</pubDate>
@@ -5544,7 +5551,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Js</title>
+				<title>JS</title>
 				<link>https://www.samrainhan.com/tags/js/</link>
 				<pubDate>Sat, 04 Jul 2015 00:00:00 +0000</pubDate>
 				<guid>https://www.samrainhan.com/tags/js/</guid>
@@ -5901,7 +5908,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Asp.NET</title>
+				<title>Asp.net</title>
 				<link>https://www.samrainhan.com/tags/asp.net/</link>
 				<pubDate>Wed, 11 Mar 2015 00:00:00 +0000</pubDate>
 				<guid>https://www.samrainhan.com/tags/asp.net/</guid>
@@ -7658,7 +7665,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Ppt</title>
+				<title>PPT</title>
 				<link>https://www.samrainhan.com/tags/ppt/</link>
 				<pubDate>Thu, 09 May 2013 00:00:00 +0000</pubDate>
 				<guid>https://www.samrainhan.com/tags/ppt/</guid>
@@ -8575,7 +8582,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Vim</title>
+				<title>VIM</title>
 				<link>https://www.samrainhan.com/tags/vim/</link>
 				<pubDate>Thu, 16 Aug 2012 00:00:00 +0000</pubDate>
 				<guid>https://www.samrainhan.com/tags/vim/</guid>
